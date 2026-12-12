@@ -1,5 +1,7 @@
 # 🔬 LLM-Powered Automated EDA Tool
 
+**Live demo:** [mayur-llm-eda.streamlit.app](https://mayur-llm-eda.streamlit.app)
+
 An AI-augmented Exploratory Data Analysis tool that accepts any CSV dataset and automatically generates **full statistical analysis, visualizations, and natural-language insights** using Claude AI — all in under 60 seconds.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
